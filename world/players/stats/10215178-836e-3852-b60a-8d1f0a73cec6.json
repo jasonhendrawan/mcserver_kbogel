@@ -1,0 +1,87 @@
+{
+  "stats": {
+    "minecraft:killed": {
+      "minecraft:zombie": 1,
+      "minecraft:sheep": 1
+    },
+    "minecraft:killed_by": {
+      "minecraft:creeper": 1
+    },
+    "minecraft:used": {
+      "minecraft:stone_shovel": 1,
+      "minecraft:cherry_log": 2,
+      "minecraft:stone_sword": 6,
+      "minecraft:sweet_berries": 13,
+      "minecraft:pink_bed": 2,
+      "minecraft:wooden_axe": 10,
+      "minecraft:cherry_sapling": 7
+    },
+    "minecraft:custom": {
+      "minecraft:interact_with_crafting_table": 5,
+      "minecraft:time_since_rest": 18138,
+      "minecraft:walk_one_cm": 185913,
+      "minecraft:leave_game": 2,
+      "minecraft:walk_under_water_one_cm": 142,
+      "minecraft:mob_kills": 2,
+      "minecraft:damage_taken": 335,
+      "minecraft:play_time": 54046,
+      "minecraft:damage_dealt": 366,
+      "minecraft:jump": 321,
+      "minecraft:time_since_death": 31130,
+      "minecraft:interact_with_furnace": 2,
+      "minecraft:sprint_one_cm": 157474,
+      "minecraft:open_chest": 23,
+      "minecraft:sleep_in_bed": 1,
+      "minecraft:fall_one_cm": 5267,
+      "minecraft:total_world_time": 54046,
+      "minecraft:fly_one_cm": 22680,
+      "minecraft:walk_on_water_one_cm": 3210,
+      "minecraft:crouch_one_cm": 598,
+      "minecraft:sneak_time": 143,
+      "minecraft:deaths": 1
+    },
+    "minecraft:picked_up": {
+      "minecraft:brown_mushroom": 14,
+      "minecraft:sweet_berries": 29,
+      "minecraft:sand": 72,
+      "minecraft:black_wool": 1,
+      "minecraft:cherry_sapling": 9,
+      "minecraft:wheat_seeds": 9,
+      "minecraft:sugar_cane": 2,
+      "minecraft:mutton": 2,
+      "minecraft:red_mushroom": 7,
+      "minecraft:pink_bed": 2,
+      "minecraft:cherry_log": 100,
+      "minecraft:pink_petals": 15
+    },
+    "minecraft:crafted": {
+      "minecraft:stone_sword": 1,
+      "minecraft:stick": 24,
+      "minecraft:wooden_axe": 1,
+      "minecraft:wooden_pickaxe": 2,
+      "minecraft:stone_shovel": 1,
+      "minecraft:stone_axe": 1,
+      "minecraft:wooden_sword": 1,
+      "minecraft:cherry_planks": 28,
+      "minecraft:wooden_shovel": 1
+    },
+    "minecraft:mined": {
+      "minecraft:tall_grass": 1,
+      "minecraft:cherry_log": 103,
+      "minecraft:pink_petals": 11,
+      "minecraft:sugar_cane": 2,
+      "minecraft:spruce_leaves": 2,
+      "minecraft:short_grass": 17,
+      "minecraft:red_mushroom": 7,
+      "minecraft:brown_mushroom": 14,
+      "minecraft:fern": 40,
+      "minecraft:sand": 72,
+      "minecraft:cherry_leaves": 15,
+      "minecraft:cherry_sapling": 1,
+      "minecraft:sweet_berry_bush": 11,
+      "minecraft:pink_bed": 1,
+      "minecraft:large_fern": 9
+    }
+  },
+  "DataVersion": 4790
+}
